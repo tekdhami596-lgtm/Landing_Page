@@ -1,0 +1,42 @@
+.nav-bar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 56px;
+}
+
+.middle{
+  display: flex;
+  gap: 40px;
+}
+
+.left-side{
+  display: flex;
+  align-items: center;
+}
+
+.right-side{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right-side .right-text{
+  font-family: Rubik;
+  font-weight: 500;
+  size: 16px;
+  color: black;
+}
+
+.right-side button{
+  width: 150px;
+  height: 45px;
+  border-radius: 50px;
+  border: 1px solid #F53855;
+  color: #F53855;
+  background-color: white;
+  margin-left: 29px;
+  font-weight: 500;
+  font-size: 16px;
+  font-family: Rubik;
+}

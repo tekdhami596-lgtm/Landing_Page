@@ -1,0 +1,18 @@
+*{
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+  font-family: Rubik;
+}
+
+
+/* body{
+  max-width: 1440px;
+  margin: auto;
+} */
+
+.container{
+  max-width: 1440px;
+  margin: auto;
+  padding: 56px 100px;
+}
